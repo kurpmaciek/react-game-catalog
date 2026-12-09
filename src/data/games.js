@@ -7,7 +7,8 @@ export const games = [
     year: 2015,
     description:
       "Gra RPG z otwartym światem, w której wcielasz się w wiedźmina Geralta z Rivii.",
-    image: "/images/placeholder.svg",
+    image: "/4b5b1ba5061b8a992cc69ac58b4245434edb4296/header.jpg",
+    appID: 292030,
   },
   {
     id: 2,
@@ -17,7 +18,8 @@ export const games = [
     year: 2011,
     description:
       "Gra logiczna, w której rozwiązujesz zagadki za pomocą portali.",
-    image: "/images/placeholder.svg",
+    image: "/faffc0f560786e2f05104a8d2fac837c6969bf13/header.jpg",
+    appID: 620,
   },
   {
     id: 3,
@@ -27,17 +29,19 @@ export const games = [
     year: 1998,
     description:
       "Gra akcji, w której wcielasz się w naukowca z tajnego laboratorium.",
-    image: "/images/placeholder.svg",
+    image: "/header.jpg",
+    appID: 70,
   },
   {
     id: 4,
-    title: "DOOM",
+    title: "DOOM II",
     genre: "Akcja",
     price: 9.99,
-    year: 1993,
+    year: 1994,
     description:
-      "Gra akcji, w której walczysz z demonami na powierzchni Marsa.",
-    image: "/images/placeholder.svg",
+      "Gra akcji, w której walczysz z demonami, które zaatakowały Ziemię.",
+    image: "/header.jpg",
+    appID: 2300
   },
   {
     id: 5,
@@ -51,10 +55,10 @@ export const games = [
   },
   {
     id: 6,
-    title: "League of Legends",
+    title: "DOTA 2",
     genre: "MOBA",
     price: 19.99,
-    year: 2005,
+    year: 2013,
     description:
       "Masz za dużo wolnego czasu? Ta turniejowa MOBA jest dla Ciebie!",
     image: "/images/placeholder.svg",
@@ -117,8 +121,9 @@ export const games = [
     year: 2007,
     description:
       "Kultowa gra akcji, w której walczysz z identycznymi najemnikami innej firmy.",
-    image: "/images/placeholder.svg",
+    image: "/header.jpg",
+    appID: 440,
   }
-  //TODO: zamien placeholdery na banery dla gier
-  //TODO: dodaj linki do tych gier na steamDB
+  //TODO: dodaj appID do kazdej gry
+  //TODO: dodaj linki do headerow tych gier z steamDB
 ];
