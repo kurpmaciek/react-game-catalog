@@ -2,12 +2,13 @@ import { useRef } from "react";
 
 function GameCard({ game }) {
   var cardDetailsRef = useRef(null);
+  var cardRef = useRef(null);
 
   var headerImage = `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${game.appID}${game.image}`;
   var storePage = `https://store.steampowered.com/app/${game.appID}`;
 
   return (
-    <div className="card game-card">
+    <div className="card game-card small-span" ref={cardRef}>
       <div className="card-body">
         <h5 className="card-title game-card-title">{game.title}</h5>
         <img className="card-image game-card-image" src={headerImage}/>
@@ -16,9 +17,11 @@ function GameCard({ game }) {
           if (cardDetailsRef.current.hidden) {
             cardDetailsRef.current.hidden = false;
             e.currentTarget.innerHTML = "↑";
+            cardRef.current.className = "card game-card big-span";
           } else {
             cardDetailsRef.current.hidden = true;
             e.currentTarget.innerHTML = "↓";
+            cardRef.current.className = "card game-card small-span";
           }
         }}>↓</button>
         <div className="card-details" ref={cardDetailsRef} hidden>
