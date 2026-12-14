@@ -1,8 +1,6 @@
 import { useRef } from "react";
 
 function GameCard({ game }) {
-  // TODO: wyświetlić obraz, gatunek, rok, cenę i opis gry
-
   var cardDetailsRef = useRef(null);
 
   var headerImage = `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${game.appID}${game.image}`;
