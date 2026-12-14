@@ -5,14 +5,17 @@ function GameCatalog({ games }) {
   // TODO: dodać stan wyszukiwarki (useState)
   // TODO: przekazać searchText i onSearchChange do SearchBar
   // TODO: wyfiltrować gry po tytule (filter)
-  // TODO: wyświetlić wszystkie gry zamiast jednej (map)
 
   return (
     <div className="game-catalog">
       <SearchBar />
       <div className="row game-list">
         <div className="col-12 col-md-6 col-lg-4">
-          <GameCard game={games[0]} />
+          {
+            games.map((game, id) => (
+              <GameCard game={game} key={id}/>
+            ))
+          }
         </div>
       </div>
     </div>
