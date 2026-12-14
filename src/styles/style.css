@@ -1,8 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap');
 
 .app-title {
+  background: linear-gradient(navy, cornflowerblue);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
   margin: 24px 0;
-  text-align: center;
+  text-align: left;
+  font-style:italic;
 }
 
 .game-card-image {
