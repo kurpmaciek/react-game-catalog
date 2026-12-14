@@ -24,4 +24,22 @@
   z-index: 1;
   background: linear-gradient(hsla(0, 0%, 75%, 0.5) 80%, hsla(0, 0%, 100%, 0));
 }
+
+
+.game-card.small-span {
+    grid-row: span 20;
+}
+
+.game-card.big-span {
+    grid-row: span 30;
+}
+
+.game-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 420px));
+    justify-content: center;
+    padding: 15px;
+    row-gap: 10px;
+    column-gap: 10px;
+}
 /* TODO: dodać style pozostałych klas (lista w README.md) */
