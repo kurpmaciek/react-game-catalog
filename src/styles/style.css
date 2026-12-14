@@ -1,6 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap');
+
 .app-title {
   margin: 24px 0;
   text-align: center;
 }
 
+.game-card-image {
+  position: relative;
+  width: 100%;
+  bottom: calc(30px + 1.3em);
+}
+
+.game-card-title {
+  font-family: 'Inter Tight';
+  font-size: 1.5em;
+  text-align: center;
+  padding-block: .3em;
+  position: relative;
+  z-index: 1;
+  background: linear-gradient(hsla(0, 0%, 75%, 0.5) 80%, hsla(0, 0%, 100%, 0));
+}
 /* TODO: dodać style pozostałych klas (lista w README.md) */

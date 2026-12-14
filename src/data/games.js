@@ -7,7 +7,8 @@ export const games = [
     year: 2015,
     description:
       "Gra RPG z otwartym światem, w której wcielasz się w wiedźmina Geralta z Rivii.",
-    image: "/images/placeholder.svg",
+    image: "/4b5b1ba5061b8a992cc69ac58b4245434edb4296/header.jpg",
+    appID: 292030,
   },
   {
     id: 2,
