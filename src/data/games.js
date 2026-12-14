@@ -28,7 +28,7 @@ export const games = [
     price: 14.99,
     year: 1998,
     description:
-      "Gra akcji, w której wcielasz się w naukowca z tajnego laboratorium.",
+      "Gra akcji, w której wcielasz się w naukowca, przez którego dochodzi do katastrofy w tajnym laboratorium.",
     image: "/header.jpg",
     appID: 70,
   },
@@ -41,17 +41,18 @@ export const games = [
     description:
       "Gra akcji, w której walczysz z demonami, które zaatakowały Ziemię.",
     image: "/header.jpg",
-    appID: 2300
+    appID: 2300,
   },
   {
     id: 5,
-    title: "Guitar Hero",
+    title: "Rocksmith 2014",
     genre: "Muzyczna",
     price: 19.99,
     year: 2005,
     description:
       "Użyj fizycznej gitary, by zagrać swoje ulubione piosenki.",
-    image: "/images/placeholder.svg",
+    image: "/header.jpg",
+    appID: 221680
   },
   {
     id: 6,
@@ -61,7 +62,8 @@ export const games = [
     year: 2013,
     description:
       "Masz za dużo wolnego czasu? Ta turniejowa MOBA jest dla Ciebie!",
-    image: "/images/placeholder.svg",
+    image: "/header.jpg",
+    appID: 570
   },
   {
     id: 7,
@@ -70,8 +72,9 @@ export const games = [
     price: 9.99,
     year: 2009,
     description:
-      "Horror, w którym zwiedzasz opuszczoną strefę drugiej, fikcyjnej katastrofy w Czarnobylu.",
-    image: "/images/placeholder.svg",
+      "Kultowy horror, w którym zwiedzasz strefę wykluczenia w Czarnobylu po drugiej, fikcyjnej katastrofie.",
+    image: "/header.jpg",
+    appID: 41700
   },
   {
     id: 8,
@@ -81,7 +84,8 @@ export const games = [
     year: 2020,
     description:
       "Horror co-op, w którym wcielasz się ze znajomymi w zespół łapaczy duchów.",
-    image: "/images/placeholder.svg",
+    image: "/c227a2855aba60f3657bc0c3a46515b8c41fb2b6/header.jpg",
+    appID: 739630
   },
   {
     id: 9,
@@ -91,7 +95,8 @@ export const games = [
     year: 2023,
     description:
       "Horror co-op, w którym zwiedzasz opuszczone planety, na których zbierasz złom dla tajemniczej firmy.",
-    image: "/images/placeholder.svg",
+    image: "/header.jpg",
+    appID: 1966720
   },
   {
     id: 10,
@@ -101,17 +106,19 @@ export const games = [
     year: 2013,
     description:
       "Rytmiczna gra platformowa, w której omijasz przeszkody do skocznej muzyki.",
-    image: "/images/placeholder.svg",
+    image: "/header.jpg",
+    appID: 322170
   },
   {
     id: 11,
-    title: "REPO",
-    genre: "Kooperacja",
+    title: "Half-Life 2",
+    genre: "Akcja",
     price: 9.99,
-    year: 2009,
+    year: 2004,
     description:
-      "Horror co-op, w którym jako robot zbierasz śmieci dla swojego właśćiciela.",
-    image: "/images/placeholder.svg",
+      "Gra akcji, w której po 10 letniej śpiączce kontynuujesz przygodę bohatera pierwszej części.",
+    image: "/header.jpg",
+    appID: 220
   },
   {
     id: 12,
@@ -120,10 +127,8 @@ export const games = [
     price: 0.00,
     year: 2007,
     description:
-      "Kultowa gra akcji, w której walczysz z identycznymi najemnikami innej firmy.",
+      "Kultowa gra akcji, w której wcielasz się w najemników jednej z dwóch odwrotnych, walczących ze sobą firm (RED i BLU).",
     image: "/header.jpg",
     appID: 440,
   }
-  //TODO: dodaj appID do kazdej gry
-  //TODO: dodaj linki do headerow tych gier z steamDB
 ];
