@@ -1,22 +1,23 @@
-import { useEffect, useState } from "react";
-
 function GameCard({ game }) {
   // TODO: wyświetlić obraz, gatunek, rok, cenę i opis gry
-  const [imgSrc, setImgSrc] = useState("/public/images/placeholder.svg");
-  useEffect(() => {
-    const baseUrl = "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/"
-    fetch(`${baseUrl + game.appID}/${game.image}`).then(res => res.blob()).then(blob => setImgSrc(URL.createObjectURL(blob)))
-  }, [])
+
+  var headerImage = `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${game.appID}${game.image}`;
+  var storePage = `https://store.steampowered.com/app/${game.appID}`;
 
   return (
     <div className="card game-card">
       <div className="card-body">
+        <img className="card-image game-card-image" src={headerImage}/>
         <h5 className="card-title game-card-title">{game.title}</h5>
-        <img src={imgSrc} alt="game-card-image" className="game-card-image" />
-        <p>Genre: {game.genre}</p>
-        <p>Year of release: {game.year}</p>
-        <p>Price: ${game.price}</p>
-        <button className="btn btn-primary">Szczegóły</button>
+        <button className="btn btn-primary" onClick={() => window.open(storePage)}>Szczegóły</button>
+
+        <div className="card-details">
+          <h6 className="card-game-genre">Gatunek: {game.genre}</h6>
+          <h6 className="card-game-year">Rok: {game.year}</h6>
+          <h6 className="card-game-price">Cena: {game.price} zł</h6>
+          <h6 className="card-game-description-header">Opis:</h6>
+          <p className="card-game-description">{game.description}</p>
+        </div>
       </div>
     </div>
   );
