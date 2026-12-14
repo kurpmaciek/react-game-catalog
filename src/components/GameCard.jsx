@@ -9,7 +9,7 @@ function GameCard({ game }) {
       <div className="card-body">
         <img className="card-image game-card-image" src={headerImage}/>
         <h5 className="card-title game-card-title">{game.title}</h5>
-        <button className="btn btn-primary" onClick={() => window.open(storePage)}>Szczegóły</button>
+        <button className="btn btn-primary" onClick={() => window.open(storePage)}>Strona steam</button>
 
         <div className="card-details">
           <h6 className="card-game-genre">Gatunek: {game.genre}</h6>
