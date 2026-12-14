@@ -10,13 +10,11 @@ function GameCatalog({ games }) {
     <div className="game-catalog">
       <SearchBar searchText={searchTerm} onSearchChange={(e)=>{setSearchTerm(e.target.value)}}/>
       <div className="row game-list">
-        <div className="col-12 col-md-6 col-lg-4">
           {
             games.filter(g => searchInTitle(g.title, searchTerm)).map((game, id) => (
               <GameCard game={game} key={id}/>
             ))
           }
-        </div>
       </div>
     </div>
   );
