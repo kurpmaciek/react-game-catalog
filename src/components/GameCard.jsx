@@ -13,7 +13,7 @@ function GameCard({ game }) {
         <h5 className="card-title game-card-title">{game.title}</h5>
         <img className="card-image game-card-image" src={headerImage}/>
         <button className="btn btn-primary" onClick={() => window.open(storePage)}>Strona steam</button>
-        <button className="btn btn-primary btn-description" onClick={(e) => {
+        <button className="btn btn-outline-info btn-description" onClick={(e) => {
           if (cardDetailsRef.current.hidden) {
             cardDetailsRef.current.hidden = false;
             e.currentTarget.innerHTML = "↑";
@@ -24,12 +24,12 @@ function GameCard({ game }) {
             cardRef.current.className = "card game-card small-span";
           }
         }}>↓</button>
-        <div className="card-details" ref={cardDetailsRef} hidden>
-          <h6 className="card-game-genre">Gatunek: {game.genre}</h6>
-          <h6 className="card-game-year">Rok: {game.year}</h6>
-          <h6 className="card-game-price">Cena: {game.price} zł</h6>
-          <h6 className="card-game-description-header">Opis:</h6>
-          <p className="card-game-description">{game.description}</p>
+        <div className="game-card-details" ref={cardDetailsRef} hidden>
+          <h6 className="game-card-genre"><span className="game-card-details-title">Gatunek:</span> {game.genre}</h6>
+          <h6 className="game-card-year"><span className="game-card-details-title">Rok:</span> {game.year}</h6>
+          <h6 className="game-card-price"><span className="game-card-details-title">Cena:</span> {game.price} zł</h6>
+          <h6 className="game-card-description-header"><span className="game-card-details-title">Opis:</span></h6>
+          <p className="game-card-description">{game.description}</p>
         </div>
       </div>
     </div>
