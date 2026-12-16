@@ -1,12 +1,17 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap');
 
+* {
+  font-family: "Inter Tight";
+}
+
 .app-title {
   background: linear-gradient(navy, cornflowerblue);
   background-clip: text;
   -webkit-text-fill-color: transparent;
   margin: 24px 0;
-  text-align: left;
-  font-style:italic;
+  text-align: center;
+  font-style: italic;
+  margin-block: .5em;
 }
 
 .game-card-image {
@@ -16,7 +21,6 @@
 }
 
 .game-card-title {
-  font-family: 'Inter Tight';
   font-size: 1.5em;
   text-align: center;
   padding-block: .3em;
@@ -31,7 +35,7 @@
 }
 
 .game-card.big-span {
-    grid-row: span 30;
+    grid-row: span 35;
 }
 
 .game-list {
@@ -43,3 +47,20 @@
     column-gap: 10px;
 }
 /* TODO: dodać style pozostałych klas (lista w README.md) */
+
+.btn-description {
+  margin-inline: .5em;
+  font-weight: 900;
+}
+
+.game-card-details {
+  margin-top: 10px;
+}
+
+.game-card-details-title {
+  font-weight: 600;
+}
+
+.btn-steampage {
+  letter-spacing: .07em;
+}
