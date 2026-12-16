@@ -7,7 +7,7 @@ export const games = [
     year: 2015,
     description:
       "Gra RPG z otwartym światem, w której wcielasz się w wiedźmina Geralta z Rivii.",
-    image: "/4b5b1ba5061b8a992cc69ac58b4245434edb4296/header.jpg",
+    image: "/public/images/headers/the_witcher_3.jpg",
     appID: 292030,
   },
   {
@@ -18,7 +18,7 @@ export const games = [
     year: 2011,
     description:
       "Gra logiczna, w której rozwiązujesz zagadki za pomocą portali.",
-    image: "/faffc0f560786e2f05104a8d2fac837c6969bf13/header.jpg",
+    image: "/public/images/headers/portal_2.jpg",
     appID: 620,
   },
   {
@@ -29,7 +29,7 @@ export const games = [
     year: 1998,
     description:
       "Gra akcji, w której wcielasz się w naukowca, przez którego dochodzi do katastrofy w tajnym laboratorium.",
-    image: "/header.jpg",
+    image: "/public/images/headers/half-life.jpg",
     appID: 70,
   },
   {
@@ -40,7 +40,7 @@ export const games = [
     year: 1994,
     description:
       "Gra akcji, w której walczysz z demonami, które zaatakowały Ziemię.",
-    image: "/header.jpg",
+    image: "/public/images/headers/doom_ii.jpg",
     appID: 2300,
   },
   {
@@ -51,7 +51,7 @@ export const games = [
     year: 2005,
     description:
       "Użyj fizycznej gitary, by zagrać swoje ulubione piosenki.",
-    image: "/header.jpg",
+    image: "/public/images/headers/rocksmith_2014.jpg",
     appID: 221680
   },
   {
@@ -62,7 +62,7 @@ export const games = [
     year: 2013,
     description:
       "Masz za dużo wolnego czasu? Ta turniejowa MOBA jest dla Ciebie!",
-    image: "/header.jpg",
+    image: "/public/images/headers/dota_2.jpg",
     appID: 570
   },
   {
@@ -73,7 +73,7 @@ export const games = [
     year: 2009,
     description:
       "Kultowy sequel horroru, w którym zwiedzasz strefę wykluczenia w Czarnobylu po drugiej, fikcyjnej katastrofie.",
-    image: "/header.jpg",
+    image: "/public/images/headers/stalker_call_of_pripyat.jpg",
     appID: 41700
   },
   {
@@ -84,7 +84,7 @@ export const games = [
     year: 2020,
     description:
       "Horror co-op, w którym wcielasz się ze znajomymi w zespół łapaczy duchów.",
-    image: "/c227a2855aba60f3657bc0c3a46515b8c41fb2b6/header.jpg",
+    image: "/public/images/headers/phasmophobia.jpg",
     appID: 739630
   },
   {
@@ -95,7 +95,7 @@ export const games = [
     year: 2023,
     description:
       "Horror co-op, w którym zwiedzasz opuszczone planety, na których zbierasz złom dla tajemniczej firmy.",
-    image: "/header.jpg",
+    image: "/public/images/headers/lethal_company.jpg",
     appID: 1966720
   },
   {
@@ -106,7 +106,7 @@ export const games = [
     year: 2013,
     description:
       "Rytmiczna gra platformowa, w której omijasz przeszkody do skocznej muzyki.",
-    image: "/header.jpg",
+    image: "/public/images/headers/geometry_dash.jpg",
     appID: 322170
   },
   {
@@ -117,7 +117,7 @@ export const games = [
     year: 2004,
     description:
       "Gra akcji, w której po 10 letniej śpiączce kontynuujesz przygodę bohatera pierwszej części.",
-    image: "/header.jpg",
+    image: "/public/images/headers/half-life_2.jpg",
     appID: 220
   },
   {
@@ -128,7 +128,7 @@ export const games = [
     year: 2007,
     description:
       "Kultowa gra akcji, w której wcielasz się w najemników jednej z dwóch odwrotnych, walczących ze sobą firm (RED i BLU).",
-    image: "/header.jpg",
+    image: "/public/images/headers/team-fortress_2.jpg",
     appID: 440,
   },
   {
@@ -139,7 +139,7 @@ export const games = [
     year: 2008,
     description:
       "Kultowy prequel horroru, w którym zwiedzasz strefę wykluczenia w Czarnobylu po drugiej, fikcyjnej katastrofie.",
-    image: "/header.jpg",
+    image: "/public/images/headers/stalker_clear_sky.jpg",
     appID: 20510,
   },
   {
@@ -150,7 +150,7 @@ export const games = [
     year: 2027,
     description:
       "Jeszcze nie wydana drużynowa gra wieloosobowa.",
-    image: "/aa249c5e8cc8f90941bd1dbdc311773cd1afe065/header.jpg",
+    image: "/public/images/headers/deadlock.jpg",
     appID: 1422450,
   },
   {
@@ -161,7 +161,7 @@ export const games = [
     year: 2007,
     description:
       "Gra logiczna, w której próbujesz uciec z tajemniczej placówki używając tworzonej w niej technologii.",
-    image: "/header.jpg",
+    image: "/public/images/headers/portal.jpg",
     appID: 400,
   },
   {
@@ -172,7 +172,7 @@ export const games = [
     year: 1997,
     description:
       "Gra akcji, w której wcielasz się w schizofrenicznego maseowego mordercę.",
-    image: "/header.jpg",
+    image: "/public/images/headers/postal.jpg",
     appID: 232770,
   },
   {
@@ -183,7 +183,7 @@ export const games = [
     year: 2006,
     description:
       "Gra piaskownica w silniku Source.",
-    image: "/header.jpg",
+    image: "/public/images/headers/garrys_mod.jpg",
     appID: 4000,
   },
   {
@@ -194,7 +194,7 @@ export const games = [
     year: 2007,
     description:
       "Futurystyczna skradanka.",
-    image: "/a59f78bdeac034d05cd6aec0d0e68b188d242990/header.jpg",
+    image: "/public/images/headers/deus_ex.jpg",
     appID: 6910,
   },
   {
@@ -205,7 +205,7 @@ export const games = [
     year: 2011,
     description:
       "Gra 2D. Piaskownica o otwartym świecie.",
-    image: "/header.jpg",
+    image: "/public/images/headers/terraria.jpg",
     appID: 105600,
   },
   {
@@ -216,7 +216,7 @@ export const games = [
     year: 2018,
     description:
       "Wieloosobowa gra typu 'mafia', gdzie niewielka ilość sabotażystów próbuje pozbyć się reszty załogi.",
-    image: "/d611f3f87743b5121532023b1d3ee2dd0e96e772/header.jpg",
+    image: "/public/images/headers/among_us.jpg",
     appID: 945360,
   },
   {
@@ -227,7 +227,7 @@ export const games = [
     year: 2009,
     description:
       "Gra akcji, w której wcielasz się w najemnika w Afrykańskim pańśtwie rozdartym przez wojnę.",
-    image: "/header.jpg",
+    image: "/public/images/headers/far_cry_2.jpg",
     appID: 19900,
   }
 ];
