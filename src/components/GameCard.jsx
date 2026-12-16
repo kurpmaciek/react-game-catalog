@@ -12,7 +12,7 @@ function GameCard({ game }) {
       <div className="card-body">
         <h5 className="card-title game-card-title">{game.title}</h5>
         <img className="card-image game-card-image" src={headerImage}/>
-        <button className="btn btn-primary" onClick={() => window.open(storePage)}>Strona steam</button>
+        <button className="btn btn-primary btn-steampage" onClick={() => window.open(storePage)}>Strona steam</button>
         <button className="btn btn-outline-info btn-description" onClick={(e) => {
           if (cardDetailsRef.current.hidden) {
             cardDetailsRef.current.hidden = false;
