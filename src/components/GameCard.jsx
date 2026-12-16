@@ -29,7 +29,7 @@ function GameCard({ game }) {
           <li className="list-group-item"><span className="game-card-details-title">Gatunek:</span> {game.genre}</li>
           <li className="list-group-item"><span className="game-card-details-title">Rok:</span> {game.year}</li>
           <li className="list-group-item"><span className="game-card-details-title">Cena:</span> {game.price}zł</li>
-          <li className="list-group-item"><span className="game-card-details-title">AppID: </span>{game.appID}</li>
+          <li className="list-group-item"><span className="game-card-details-title">AppID:</span> {game.appID}</li>
           <li className="list-group-item">
             <span className="game-card-details-title">Opis:</span>
             <p className="game-card-description">{game.description}</p>
