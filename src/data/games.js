@@ -72,7 +72,7 @@ export const games = [
     price: 9.99,
     year: 2009,
     description:
-      "Kultowy horror, w którym zwiedzasz strefę wykluczenia w Czarnobylu po drugiej, fikcyjnej katastrofie.",
+      "Kultowy sequel horroru, w którym zwiedzasz strefę wykluczenia w Czarnobylu po drugiej, fikcyjnej katastrofie.",
     image: "/header.jpg",
     appID: 41700
   },
@@ -130,5 +130,115 @@ export const games = [
       "Kultowa gra akcji, w której wcielasz się w najemników jednej z dwóch odwrotnych, walczących ze sobą firm (RED i BLU).",
     image: "/header.jpg",
     appID: 440,
+  },
+  {
+    id: 13,
+    title: "S.T.A.L.K.E.R.: Clear Sky",
+    genre: "Akcja",
+    price: 9.99,
+    year: 2008,
+    description:
+      "Kultowy prequel horroru, w którym zwiedzasz strefę wykluczenia w Czarnobylu po drugiej, fikcyjnej katastrofie.",
+    image: "/header.jpg",
+    appID: 20510,
+  },
+  {
+    id: 14,
+    title: "Deadlock",
+    genre: "Akcja",
+    price: 0.00,
+    year: 2027,
+    description:
+      "Jeszcze nie wydana drużynowa gra wieloosobowa.",
+    image: "/aa249c5e8cc8f90941bd1dbdc311773cd1afe065/header.jpg",
+    appID: 1422450,
+  },
+  {
+    id: 15,
+    title: "Portal",
+    genre: "Logiczna",
+    price: 9.99,
+    year: 2007,
+    description:
+      "Gra logiczna, w której próbujesz uciec z tajemniczej placówki używając tworzonej w niej technologii.",
+    image: "/header.jpg",
+    appID: 400,
+  },
+  {
+    id: 16,
+    title: "Postal",
+    genre: "Akcja",
+    price: 0.00,
+    year: 1997,
+    description:
+      "Gra akcji, w której wcielasz się w schizofrenicznego maseowego mordercę.",
+    image: "/header.jpg",
+    appID: 232770,
+  },
+  {
+    id: 16,
+    title: "Postal",
+    genre: "Akcja",
+    price: 0.00,
+    year: 1997,
+    description:
+      "Izometryczna gra akcji, w której wcielasz się w schizofrenicznego maseowego mordercę.",
+    image: "/header.jpg",
+    appID: 232770,
+  },
+  {
+    id: 17,
+    title: "Garry's Mod",
+    genre: "Akcja",
+    price: 9.99,
+    year: 2006,
+    description:
+      "Gra piaskownica w silniku Source.",
+    image: "/header.jpg",
+    appID: 4000,
+  },
+  {
+    id: 18,
+    title: "Deus Ex",
+    genre: "Skradanka",
+    price: 6.99,
+    year: 2007,
+    description:
+      "Futurystyczna skradanka.",
+    image: "/a59f78bdeac034d05cd6aec0d0e68b188d242990/header.jpg",
+    appID: 6910,
+  },
+  {
+    id: 19,
+    title: "Terraria",
+    genre: "Piaskownica",
+    price: 9.99,
+    year: 2011,
+    description:
+      "Gra 2D. Piaskownica o otwartym świecie.",
+    image: "/header.jpg",
+    appID: 105600,
+  },
+  {
+    id: 20,
+    title: "Among Us",
+    genre: "Detektywistyczna",
+    price: 4.99,
+    year: 2018,
+    description:
+      "Wieloosobowa gra typu 'mafia', gdzie niewielka ilość sabotażystów próbuje pozbyć się reszty załogi.",
+    image: "/d611f3f87743b5121532023b1d3ee2dd0e96e772/header.jpg",
+    appID: 945360,
+  },
+  {
+    id: 21,
+    title: "Far Cry 2",
+    genre: "Akcja",
+    price: 9.99,
+    year: 2009,
+    description:
+      "Gra akcji, w której wcielasz się w najemnika w Afrykańskim pańśtwie rozdartym przez wojnę.",
+    image: "/header.jpg",
+    appID: 19900,
   }
 ];
