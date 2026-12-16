@@ -176,17 +176,6 @@ export const games = [
     appID: 232770,
   },
   {
-    id: 16,
-    title: "Postal",
-    genre: "Akcja",
-    price: 0.00,
-    year: 1997,
-    description:
-      "Izometryczna gra akcji, w której wcielasz się w schizofrenicznego maseowego mordercę.",
-    image: "/header.jpg",
-    appID: 232770,
-  },
-  {
     id: 17,
     title: "Garry's Mod",
     genre: "Akcja",
