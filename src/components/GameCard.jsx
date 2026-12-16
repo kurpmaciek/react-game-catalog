@@ -24,13 +24,16 @@ function GameCard({ game }) {
             cardRef.current.className = "card game-card small-span";
           }
         }}>↓</button>
-        <div className="game-card-details" ref={cardDetailsRef} hidden>
-          <h6 className="game-card-genre"><span className="game-card-details-title">Gatunek:</span> {game.genre}</h6>
-          <h6 className="game-card-year"><span className="game-card-details-title">Rok:</span> {game.year}</h6>
-          <h6 className="game-card-price"><span className="game-card-details-title">Cena:</span> {game.price} zł</h6>
-          <h6 className="game-card-description-header"><span className="game-card-details-title">Opis:</span></h6>
-          <p className="game-card-description">{game.description}</p>
-        </div>
+
+        <ul className="list-group game-card-details" hidden ref={cardDetailsRef}>
+          <li className="list-group-item"><span className="game-card-details-title">Gatunek:</span> {game.genre}</li>
+          <li className="list-group-item"><span className="game-card-details-title">Rok:</span> {game.year}</li>
+          <li className="list-group-item"><span className="game-card-details-title">Cena:</span> {game.price}zł</li>
+          <li className="list-group-item">
+            <span className="game-card-details-title">Opis:</span>
+            <p className="game-card-description">{game.description}</p>
+          </li>
+        </ul>
       </div>
     </div>
   );
